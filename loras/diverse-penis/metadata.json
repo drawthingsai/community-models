@@ -1,0 +1,15 @@
+{
+  "download": {
+    "file": "https://civitai.com/api/download/models/3143143"
+  },
+  "name": "Diverse Penis",
+  "prefix": "",
+  "is_lo_ha": false,
+  "version": "krea_2",
+  "file": "diverse_penis_lora_f16.ckpt",
+  "weight": {
+    "value": 1.0,
+    "lower_bound": 0.5,
+    "upper_bound": 1.5
+  }
+}

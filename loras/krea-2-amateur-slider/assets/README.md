@@ -1,0 +1,1 @@
+Amateur photography slider for Krea 2. Examples on CivitAI.
