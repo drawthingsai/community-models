@@ -37,7 +37,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: tools/.cache
-          key: ${{ runner.os }}-bazel-swift-6.0.3
+          key: ${{ runner.os }}-bazel-swift-6.4.2
 
       - name: Configure S3 / R2
         run: |
@@ -59,10 +59,10 @@ jobs:
         run: |
           sudo apt update
           sudo apt -y install clang libicu-dev
-          curl -LO "https://download.swift.org/swift-6.0.3-release/ubuntu2204/swift-6.0.3-RELEASE/swift-6.0.3-RELEASE-ubuntu22.04.tar.gz"
-          tar xzf swift-6.0.3-RELEASE-ubuntu22.04.tar.gz
-          rm swift-6.0.3-RELEASE-ubuntu22.04.tar.gz
-          mv swift-6.0.3-RELEASE-ubuntu22.04 "${GITHUB_WORKSPACE}/swift"
+          curl -LO "https://download.swift.org/swift-6.4.2-release/ubuntu2204/swift-6.4.2-RELEASE/swift-6.4.2-RELEASE-ubuntu22.04.tar.gz"
+          tar xzf swift-6.4.2-RELEASE-ubuntu22.04.tar.gz
+          rm swift-6.4.2-RELEASE-ubuntu22.04.tar.gz
+          mv swift-6.4.2-RELEASE-ubuntu22.04 "${GITHUB_WORKSPACE}/swift"
           rm "${GITHUB_WORKSPACE}/swift/usr/bin/swift"
           ln -s "${GITHUB_WORKSPACE}/swift/usr/bin/swift-frontend" "${GITHUB_WORKSPACE}/swift/usr/bin/swift"
           echo "${GITHUB_WORKSPACE}/swift/usr/bin" >> "$GITHUB_PATH"
