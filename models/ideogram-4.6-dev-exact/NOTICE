@@ -1,0 +1,6 @@
+Ideogram 4.6 is provided under and subject to the Ideogram Non-Commercial Model Agreement available at https://github.com/ideogram-oss/ideogram4.6/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL. All rights reserved. Copyright © Ideogram, Inc.
+
+Modification notice for ideogram_4.6_dev_f16.ckpt
+Draw Things converted the upstream Ideogram 4.6 dev diffusion transformer weights to FP16 and serialized them in the Draw Things checkpoint format. This conversion is unofficial.
+
+The Qwen3-VL-8B-Instruct encoder is licensed under Apache 2.0: https://github.com/QwenLM/Qwen3-VL/blob/main/LICENSE.

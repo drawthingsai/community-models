@@ -1,0 +1,22 @@
+{
+  "name" : "Ideogram 4.6 [dev] (Exact)",
+  "version" : "ideogram_4.6",
+  "autoencoder" : "flux_2_vae_f16.ckpt",
+  "prefix" : "",
+  "modifier" : "kontext",
+  "default_scale" : 16,
+  "hires_fix_scale" : 32,
+  "file" : "ideogram_4.6_dev_f16.ckpt",
+  "upcast_attention" : false,
+  "text_encoder" : "qwen_3_vl_8b_instruct_q8p.ckpt",
+  "high_precision_autoencoder": false,
+  "padded_text_encoding_length": 0,
+  "note" : "[Ideogram 4.6 [dev]](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) is a 9.3 billion parameter model for precise image editing and text-to-image generation. Put the image to edit on the canvas and add more reference images in the moodboard, the prompt refers to them as image 1, image 2 and so on. Start with 12 DDIM Trailing steps, Text Guidance 1, and Shift 3.85 with resolution-dependent shift disabled. Released under the [Ideogram 4.6 Non-Commercial license](https://github.com/ideogram-oss/ideogram4.6/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL).",
+  "copyright" : "© 2026 Ideogram",
+  "hugging_face_link": "ideogram-ai/Ideogram-4.6-dev",
+  "converted": {
+    "ideogram_4.6_dev_f16.ckpt": "2d238b461b826707d6548555c4700d75a18026a4bc43b0803369c0fe7ad377ec",
+    "flux_2_vae_f16.ckpt": "48369d4b1495aec3df0579591f4bf9c199a73cc288130df2359c4a173c5ae864",
+    "qwen_3_vl_8b_instruct_q8p.ckpt": "54d29b3e951c233ae800604848b83422a48629857c70fb83c4620eb31d900b9a"
+  }
+}

@@ -1,3 +1,4 @@
+ideogram-4.6-dev
 minimax-h3-image
 pika-h3-flex-fl2va
 pika-h3-flex-ref2va
@@ -20,6 +21,7 @@ flux-2-klein-9b
 flux-2-klein-9b-kv
 flux-2-dev
 flux-2-klein-base-9b
+ideogram-4.6-dev-exact
 flux-3-klein-exact
 flux-3-klein-base-exact
 qwen-image-2.1-turbo-exact
