@@ -18,6 +18,7 @@
     "zeroNegativePrompt": true,
     "expandPromptToJson": false,
     "preserveOriginalAfterInpaint": true,
+    "snapback": true,
     "model": "ideogram_4.6_dev_i8x.ckpt",
     "steps": 12,
     "upscalerScaleFactor": 0,
